@@ -2512,6 +2512,7 @@ PRODUCT_PACKAGES += \
     WfdCommon \
     com.qti.dpmframework \
     dpmapi \
+    xiaomi-pencilengine-pad \
     android.hardware.drm-service.xml \
     android.hardware.security.keymint-service-qti.xml \
     bttpi-saidl.xml \

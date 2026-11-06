@@ -37154,6 +37154,15 @@ dex_import {
     system_ext_specific: true,
 }
 
+dex_import {
+    name: "xiaomi-pencilengine-pad",
+    owner: "xiaomi",
+    jars: [
+        "proprietary/system_ext/framework/xiaomi-pencilengine-pad.jar",
+    ],
+    system_ext_specific: true,
+}
+
 prebuilt_etc_xml {
     name: "android.hardware.drm-service.xml",
     owner: "xiaomi",
