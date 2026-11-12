@@ -444,22 +444,22 @@
                 </custom-config>
                 <custom-config key="voip_remote_record_single">
                     <channels>4</channels>
-                    <ec_enable>0</ec_enable>
+                    <ec_enable>1</ec_enable>
                     <snd_device_name>speaker-tmic-single</snd_device_name>
                 </custom-config>
                 <custom-config key="voip_remote_record_multi">
                     <channels>3</channels>
-                    <ec_enable>0</ec_enable>
+                    <ec_enable>1</ec_enable>
                     <snd_device_name>speaker-tmic-multi</snd_device_name>
                 </custom-config>
                 <custom-config key="voip_remote_record_vpnr">
                     <channels>4</channels>
-                    <ec_enable>0</ec_enable>
+                    <ec_enable>1</ec_enable>
                     <snd_device_name>speaker-tmic-single</snd_device_name>
                 </custom-config>
                 <custom-config key="voip_remote_record_surround">
                     <channels>3</channels>
-                    <ec_enable>0</ec_enable>
+                    <ec_enable>1</ec_enable>
                     <snd_device_name>speaker-tmic-surround</snd_device_name>
                 </custom-config>
             </usecase>
