@@ -601,6 +601,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/uke/proprietary/odm/etc/init/vendor.xiaomi.hw.touchfeature-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hw.touchfeature-service.rc \
     vendor/xiaomi/uke/proprietary/odm/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc \
     vendor/xiaomi/uke/proprietary/odm/etc/izat_device.conf:$(TARGET_COPY_OUT_ODM)/etc/izat_device.conf \
+    vendor/xiaomi/uke/proprietary/odm/etc/mdss_dsi_o82_36_02_0a_dualdsi_dsc_vid_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/mdss_dsi_o82_36_02_0a_dualdsi_dsc_vid_mi.xml \
+    vendor/xiaomi/uke/proprietary/odm/etc/mdss_dsi_o82_42_02_0b_dualdsi_dsc_vid_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/mdss_dsi_o82_42_02_0b_dualdsi_dsc_vid_mi.xml \
     vendor/xiaomi/uke/proprietary/odm/etc/sensors/config/chre_dynamic_sensors.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/chre_dynamic_sensors.json \
     vendor/xiaomi/uke/proprietary/odm/etc/sensors/config/json.lst:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/json.lst \
     vendor/xiaomi/uke/proprietary/odm/etc/sensors/config/lanai_qsh_ble_0.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/lanai_qsh_ble_0.json \
