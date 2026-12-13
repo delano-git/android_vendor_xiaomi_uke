@@ -597,6 +597,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/uke/proprietary/odm/etc/init/init.foursemi.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.foursemi.rc \
     vendor/xiaomi/uke/proprietary/odm/etc/init/init.sia91xx.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.sia91xx.rc \
     vendor/xiaomi/uke/proprietary/odm/etc/init/init.xiaomi_hall.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.xiaomi_hall.rc \
+    vendor/xiaomi/uke/proprietary/odm/etc/init/vendor.xiaomi.hardware.aidl.midevauth@1.0-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hardware.aidl.midevauth@1.0-service.rc \
+    vendor/xiaomi/uke/proprietary/odm/etc/init/vendor.xiaomi.hardware.keyboardnanoapp_aidl-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hardware.keyboardnanoapp_aidl-service.rc \
     vendor/xiaomi/uke/proprietary/odm/etc/init/vendor.xiaomi.hardware.mediaeventgatherservice.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hardware.mediaeventgatherservice.rc \
     vendor/xiaomi/uke/proprietary/odm/etc/init/vendor.xiaomi.hw.touchfeature-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hw.touchfeature-service.rc \
     vendor/xiaomi/uke/proprietary/odm/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc \
@@ -2277,6 +2279,7 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.camera.synthetic-impl \
     vendor.xiaomi.hardware.display.mihwcextension-V1-ndk \
     vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk \
+    vendor.xiaomi.hardware.keyboardnanoapp_aidl-V1-ndk \
     vendor.xiaomi.hardware.quickcamera-V1-ndk \
     vendor.xiaomi.hardware.seccam-V1-ndk \
     vendor.xiaomi.hw.touchfeature-V1-ndk_platform \
@@ -2474,6 +2477,7 @@ PRODUCT_PACKAGES += \
     libmialgo_sd \
     libmialgo_utils \
     libmialgo_video_seg_depth \
+    libmidevauth \
     libmieventnodewatch \
     libmiocr \
     libmiphone_capture_bokeh \
@@ -2500,6 +2504,7 @@ PRODUCT_PACKAGES += \
     libwvkeybox \
     libxmi_hdr_checker \
     libxmi_slow_motion_mein \
+    vendor.xiaomi.hardware.aidl.midevauth-V1-ndk_platform \
     vendor.xiaomi.hardware.mediaeventgatherservice-V1-ndk \
     odm_lib_rfsa_adsp_libmialgo_ell_cdsp_skel_so \
     com.google.android.widevine.nonupdatable \
@@ -2508,6 +2513,7 @@ PRODUCT_PACKAGES += \
     IWlanService \
     TimeService \
     com.qualcomm.qti.gpudrivers.pineapple.api34 \
+    MiDevAuthService \
     WfdService \
     dpmserviceapp \
     WfdCommon \
@@ -2551,6 +2557,8 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.dynamiccameraserver.xml \
     vendor.xiaomi.hardware.quickcamera.xml \
     vendor.qti.qccsyshal_aidl-service.xml \
+    manifest_vendor.xiaomi.hardware.aidl.midevauth.xml \
+    vendor.xiaomi.hardware.keyboardnanoapp_aidl-service.xml \
     vendor.xiaomi.hardware.mediaeventgatherservice.xml \
     vendor.xiaomi.hw.touchfeature-service.xml \
     vendor.xiaomi.sensor.citsensorservice.aidl.xml \
@@ -2673,10 +2681,12 @@ PRODUCT_PACKAGES += \
     qccsyshal_aidl-service \
     tcmd \
     wfdservice64 \
+    vendor.xiaomi.hardware.keyboardnanoapp_aidl-service \
     vendor.xiaomi.hardware.mediaeventgatherservice-service \
     vendor.xiaomi.hw.touchfeature-service \
     vendor.xiaomi.sensor.citsensorservice.aidl \
     init.mi.serial \
+    midevauthd \
     touch_report_debug \
     toucheventcheck
 
