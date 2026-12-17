@@ -1,6 +1,6 @@
 on boot
     chown system system /dev/nanodev0
-    chmod 0664 /dev/nanodev0
+    chmod 0660 /dev/nanodev0
     chown system system /sys/class/nanodev/nanodev0/_version176x
     chmod 0664 /sys/class/nanodev/nanodev0/_version176x
     chown system system /sys/class/nanodev/nanodev0/_version803x
